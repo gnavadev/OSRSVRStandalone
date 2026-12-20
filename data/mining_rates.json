@@ -1,0 +1,26 @@
+{
+  "rocks": {
+    "copper": {
+      "id": "copper",
+      "display_name": "Copper rocks",
+      "mining_level_req": 1,
+      "xp_per_ore": 17.5,
+      "ore_item_id": "copper_ore",
+      "rock_toughness": 65.0,
+      "respawn_ticks": 8,
+      "intact_mesh": "res://private_assets/osrs/objects/rock_copper.glb",
+      "empty_mesh": "res://private_assets/osrs/objects/rock_empty.glb"
+    },
+    "tin": {
+      "id": "tin",
+      "display_name": "Tin rocks",
+      "mining_level_req": 1,
+      "xp_per_ore": 17.5,
+      "ore_item_id": "tin_ore",
+      "rock_toughness": 65.0,
+      "respawn_ticks": 8,
+      "intact_mesh": "res://private_assets/osrs/objects/rock_tin.glb",
+      "empty_mesh": "res://private_assets/osrs/objects/rock_empty.glb"
+    }
+  }
+}

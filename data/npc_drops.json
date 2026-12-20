@@ -1,0 +1,20 @@
+{
+  "npcs": {
+    "goblin": {
+      "display_name": "Goblin",
+      "hitpoints": 5,
+      "defence_level": 1,
+      "respawn_ticks": 25,
+      "drops": [
+        { "item_id": "coins", "min_qty": 1, "max_qty": 15, "weight": 60 }
+      ]
+    },
+    "cow": {
+      "display_name": "Cow",
+      "hitpoints": 8,
+      "defence_level": 1,
+      "respawn_ticks": 25,
+      "drops": []
+    }
+  }
+}

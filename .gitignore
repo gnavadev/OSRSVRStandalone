@@ -1,0 +1,7 @@
+.godot/
+/android/
+/builds/
+/private_assets/
+/tools/osrs_extract/cache/
+*.tmp
+export_credentials.cfg

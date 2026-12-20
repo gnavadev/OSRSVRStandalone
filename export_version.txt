@@ -1,0 +1,9 @@
+editor_version=4.7.2.stable.official.ed1daf0bf
+godot_major=4
+godot_minor=7
+godot_patch=2
+status=stable
+commit_hash=ed1daf0bf
+renderer=mobile_vulkan
+openxr_spec=1.1
+targets=quest3_android_arm64,steam_frame_linux_arm64,pcvr_vulkan_x86_64

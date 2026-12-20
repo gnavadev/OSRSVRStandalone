@@ -1,0 +1,51 @@
+{
+  "scale": {
+    "tile_size_meters": 1.20,
+    "osrs_unit_to_meters": 0.009375,
+    "default_eye_height_meters": 1.60
+  },
+  "tick": {
+    "tick_duration_sec": 0.600
+  },
+  "locomotion": {
+    "walk_speed_mps": 2.00,
+    "run_speed_mps": 4.00,
+    "run_drain_threshold_meters": 1.20,
+    "default_snap_turn_deg": 45.0,
+    "alt_snap_turn_deg": 30.0,
+    "teleport_max_distance_meters": 12.0
+  },
+  "readiness": {
+    "min_tip_velocity_mps": 1.25,
+    "min_swing_arc_deg": 18.0,
+    "min_swing_travel_meters": 0.16,
+    "max_wide_arc_deg": 105.0,
+    "max_wide_travel_meters": 0.85,
+    "min_width_multiplier": 0.40,
+    "max_width_multiplier": 2.00,
+    "wide_swing_threshold": 0.72,
+    "swing_rebound_cooldown_sec": 0.28,
+    "early_swing_buffer_sec": 0.150,
+    "rhythm_assist_proximity_meters": 1.65,
+    "max_chop_tile_chebyshev": 3
+  },
+  "haptics": {
+    "ready_duration_ms": 40,
+    "ready_amplitude": 0.45,
+    "impact_duration_ms": 70,
+    "impact_amplitude": 0.85,
+    "frequency_hz": 160.0
+  },
+  "inventory": {
+    "max_slots": 28,
+    "grid_cols": 4,
+    "grid_rows": 7,
+    "slot_spacing_meters": 0.068,
+    "satchel_forward_offset_meters": 0.62,
+    "satchel_vertical_offset_meters": -0.08
+  },
+  "wrist_bracer": {
+    "look_dot_threshold": 0.42,
+    "forearm_hover_offset_meters": 0.03
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "base_action_ticks": 5,
+  "spots": {
+    "swamp_net": {
+      "tool": "small_fishing_net",
+      "bait": "",
+      "cascade": [
+        { "fish_id": "raw_anchovies", "level_req": 15, "xp": 40.0, "low": 24, "high": 74 },
+        { "fish_id": "raw_shrimps", "level_req": 1, "xp": 10.0, "low": 48, "high": 256 }
+      ]
+    },
+    "river_lum_fly": {
+      "tool": "fly_fishing_rod",
+      "bait": "feather",
+      "cascade": [
+        { "fish_id": "raw_salmon", "level_req": 30, "xp": 70.0, "low": 16, "high": 96 },
+        { "fish_id": "raw_trout", "level_req": 20, "xp": 50.0, "low": 32, "high": 192 }
+      ]
+    }
+  }
+}
